@@ -2,15 +2,15 @@ about:
   description: "A CLI tool for defining and running multi-agent workflows with the GitHub Copilot SDK and Anthropic Agents SDK."
   license: MIT
   homepage: 
-  head: 8337dec
+  head: a54e938
   archived: false
   latestVersion: "v0.1.47"
   latestRelease: "v0.1.47"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T15:53:45Z
+  collectedAt: 2026-12-02T21:30:59Z
 timeline:
   created: 2026-02-02
-  lastCommit: 2026-11-30
+  lastCommit: 2026-12-01
   lastVersion: 2026-11-20
   lastRelease: 2026-11-20
   lastPrerelease: 
@@ -19,11 +19,11 @@ popularity:
   watcher: 4
   fork: 83
   release: 48
-  contributor: 4349
-  pullRequest: 460
-  issue: 201
+  contributor: 4352
+  pullRequest: 461
+  issue: 202
 language:
-  Python: 16345589
+  Python: 16467348
   TypeScript: 690608
   Shell: 49053
   PowerShell: 38639
@@ -31,72 +31,72 @@ language:
   CSS: 5010
   Makefile: 2971
   HTML: 840
-totalBytes: 17140520
+totalBytes: 17262279
 recent:
   last30d:
-    since: 2026-11-01
-    release: 4
-    mergedPR: 25
+    since: 2026-11-02
+    release: 3
+    mergedPR: 24
     openPR: 4
     closedIssue: 2
-    openIssue: 3
-    commit: 23
+    openIssue: 4
+    commit: 24
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 6
-    mergedPR: 56
+    mergedPR: 57
     openPR: 4
     closedIssue: 6
-    openIssue: 8
-    commit: 53
+    openIssue: 9
+    commit: 54
   last90d:
-    since: 2026-09-02
-    release: 12
-    mergedPR: 115
+    since: 2026-09-03
+    release: 11
+    mergedPR: 116
     openPR: 5
     closedIssue: 21
-    openIssue: 10
-    commit: 117
+    openIssue: 11
+    commit: 118
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 29
-    mergedPR: 264
+    mergedPR: 265
     openPR: 12
     closedIssue: 111
-    openIssue: 15
-    commit: 269
+    openIssue: 16
+    commit: 270
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 48
-    mergedPR: 421
+    mergedPR: 422
     openPR: 18
     closedIssue: 181
-    openIssue: 20
-    commit: 432
-  last720d:
-    since: 2024-12-11
-    release: 48
-    mergedPR: 421
-    openPR: 18
-    closedIssue: 181
-    openIssue: 20
+    openIssue: 21
     commit: 433
+  last720d:
+    since: 2024-12-12
+    release: 48
+    mergedPR: 422
+    openPR: 18
+    closedIssue: 181
+    openIssue: 21
+    commit: 434
 total:
   release: 48
-  mergedPR: 421
+  mergedPR: 422
   openPR: 18
   closedIssue: 181
-  openIssue: 20
-  commit: 433
+  openIssue: 21
+  commit: 434
 ---
 path: /home/runner/.x-repo/github.com/microsoft/conductor
-collectedAt: 2026-12-01T15:53:51Z
+collectedAt: 2026-12-02T21:31:05Z
 loc:
   Python:
-    code: 330087
-    comments: 19055
-    blanks: 51836
-    files: 685
+    code: 332701
+    comments: 19114
+    blanks: 52251
+    files: 695
   TypeScript:
     code: 8533
     comments: 1605
@@ -133,7 +133,7 @@ loc:
     blanks: 36
     files: 2
   Toml:
-    code: 143
+    code: 144
     comments: 48
     blanks: 15
     files: 1
@@ -164,20 +164,20 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 31195
-    blanks: 8857
-    files: 93
+    comments: 31289
+    blanks: 8876
+    files: 95
   Text:
     code: 0
     comments: 1
     blanks: 0
     files: 1
 total:
-  code: 363254
-  comments: 55744
-  blanks: 64190
-  files: 962
+  code: 365876
+  comments: 55897
+  blanks: 64624
+  files: 974
 ---
 
 ---
-{"id":453220160,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORG39AM4bA5dA","tag_name":"v0.1.47","target_commitish":"main","name":"Conductor 0.1.47","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-20T21:49:19Z","updated_at":"2026-11-20T22:00:18Z","published_at":"2026-11-20T22:00:18Z","assets":[{"id":773489105,"node_id":"RA_kwDORG39AM4uGoHR","name":"conductor_cli-0.1.47-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1769867,"digest":"sha256:91ac8132c73286b943b0db52a3a0d4e0be2e3d0646ff09dc50c6e45103706c4a","download_count":719,"created_at":"2026-11-20T22:00:17Z","updated_at":"2026-11-20T22:00:18Z"},{"id":773489109,"node_id":"RA_kwDORG39AM4uGoHV","name":"conductor_cli-0.1.47.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":6074745,"digest":"sha256:68e0be80c5d4925a9bead08e664f1a8c70d155f77dd64837fde14958300594bc","download_count":8,"created_at":"2026-11-20T22:00:17Z","updated_at":"2026-11-20T22:00:18Z"},{"id":773489107,"node_id":"RA_kwDORG39AM4uGoHT","name":"constraints.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":2024,"digest":"sha256:9ecb3e92a3bfbd066c04c625e57bf7ec57c031d460a337550ba347ede1b7a270","download_count":375,"created_at":"2026-11-20T22:00:17Z","updated_at":"2026-11-20T22:00:17Z"},{"id":773489104,"node_id":"RA_kwDORG39AM4uGoHQ","name":"constraints.txt.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":87,"digest":"sha256:04a2568b52b8c5b85dd50442e019fe024d2e4badbb335002b5126be9fbc03baa","download_count":361,"created_at":"2026-11-20T22:00:17Z","updated_at":"2026-11-20T22:00:17Z"}],"body":"## [0.1.47] - 2026-11-20\n\n### Fixed\n\n- **Copilot agents work with Copilot CLI 1.0.113 and later again.** Those CLIs\n  speak Copilot SDK protocol 4, which no `github-copilot-sdk` 1.x release\n  supports, so every Copilot agent failed at startup with `SDK protocol version\n  mismatch: SDK supports versions 3-3, but server reports version 4` whenever the\n  SDK reached such a CLI (for example through `COPILOT_CLI_PATH`, or an external\n  `runtime_url`). The Copilot provider now uses the SDK's renamed 2.x release,\n  `microsoft-copilot-sdk>=2.0.1,<3` (still imported as `copilot`), which speaks\n  protocol 4.\n\n  Behaviour is otherwise unchanged. The Copilot runtime still runs as a child\n  process that inherits Conductor's environment (`COPILOT_CLI_PATH`, CAPI and\n  integration-id variables) rather than SDK 2.x's new in-process default, so\n  dead-runtime recovery and crash isolation keep working, and `runtime.provider`\n  custom routing still sends every model to the configured endpoint.\n\n  SDK 2.x cannot talk to protocol-3 CLIs (Copilot CLI 1.0.112 and earlier). If\n  `COPILOT_CLI_PATH` or `runtime_url` points at one, Conductor now stops with a\n  non-retryable error naming the CLI to update instead of retrying; unset\n  `COPILOT_CLI_PATH` to let the SDK download a matching CLI. Install-script\n  upgrades replace the old SDK automatically. In an environment you manage\n  yourself, `pip uninstall github-copilot-sdk` before upgrading, because both\n  distributions install the same `copilot` package. Existing Docker and ACA\n  runner images keep their own SDK and CLI pair and keep working. To move them\n  to SDK 2.x, rebuild ACA images with `--build-arg\n  CONDUCTOR_VERSION=v0.1.47` (or a later tag or SHA), because the\n  Dockerfile's default pin predates it; custom images must update their\n  equivalent version pins. Rebuild that way any image that supplies its own\n  Copilot CLI newer than 1.0.112. (#651)\n\n\n"}
+{"id":453220160,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORG39AM4bA5dA","tag_name":"v0.1.47","target_commitish":"main","name":"Conductor 0.1.47","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-20T21:49:19Z","updated_at":"2026-11-20T22:00:18Z","published_at":"2026-11-20T22:00:18Z","assets":[{"id":773489105,"node_id":"RA_kwDORG39AM4uGoHR","name":"conductor_cli-0.1.47-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1769867,"digest":"sha256:91ac8132c73286b943b0db52a3a0d4e0be2e3d0646ff09dc50c6e45103706c4a","download_count":736,"created_at":"2026-11-20T22:00:17Z","updated_at":"2026-11-20T22:00:18Z"},{"id":773489109,"node_id":"RA_kwDORG39AM4uGoHV","name":"conductor_cli-0.1.47.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":6074745,"digest":"sha256:68e0be80c5d4925a9bead08e664f1a8c70d155f77dd64837fde14958300594bc","download_count":15,"created_at":"2026-11-20T22:00:17Z","updated_at":"2026-11-20T22:00:18Z"},{"id":773489107,"node_id":"RA_kwDORG39AM4uGoHT","name":"constraints.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":2024,"digest":"sha256:9ecb3e92a3bfbd066c04c625e57bf7ec57c031d460a337550ba347ede1b7a270","download_count":579,"created_at":"2026-11-20T22:00:17Z","updated_at":"2026-11-20T22:00:17Z"},{"id":773489104,"node_id":"RA_kwDORG39AM4uGoHQ","name":"constraints.txt.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":87,"digest":"sha256:04a2568b52b8c5b85dd50442e019fe024d2e4badbb335002b5126be9fbc03baa","download_count":555,"created_at":"2026-11-20T22:00:17Z","updated_at":"2026-11-20T22:00:17Z"}],"body":"## [0.1.47] - 2026-11-20\n\n### Fixed\n\n- **Copilot agents work with Copilot CLI 1.0.113 and later again.** Those CLIs\n  speak Copilot SDK protocol 4, which no `github-copilot-sdk` 1.x release\n  supports, so every Copilot agent failed at startup with `SDK protocol version\n  mismatch: SDK supports versions 3-3, but server reports version 4` whenever the\n  SDK reached such a CLI (for example through `COPILOT_CLI_PATH`, or an external\n  `runtime_url`). The Copilot provider now uses the SDK's renamed 2.x release,\n  `microsoft-copilot-sdk>=2.0.1,<3` (still imported as `copilot`), which speaks\n  protocol 4.\n\n  Behaviour is otherwise unchanged. The Copilot runtime still runs as a child\n  process that inherits Conductor's environment (`COPILOT_CLI_PATH`, CAPI and\n  integration-id variables) rather than SDK 2.x's new in-process default, so\n  dead-runtime recovery and crash isolation keep working, and `runtime.provider`\n  custom routing still sends every model to the configured endpoint.\n\n  SDK 2.x cannot talk to protocol-3 CLIs (Copilot CLI 1.0.112 and earlier). If\n  `COPILOT_CLI_PATH` or `runtime_url` points at one, Conductor now stops with a\n  non-retryable error naming the CLI to update instead of retrying; unset\n  `COPILOT_CLI_PATH` to let the SDK download a matching CLI. Install-script\n  upgrades replace the old SDK automatically. In an environment you manage\n  yourself, `pip uninstall github-copilot-sdk` before upgrading, because both\n  distributions install the same `copilot` package. Existing Docker and ACA\n  runner images keep their own SDK and CLI pair and keep working. To move them\n  to SDK 2.x, rebuild ACA images with `--build-arg\n  CONDUCTOR_VERSION=v0.1.47` (or a later tag or SHA), because the\n  Dockerfile's default pin predates it; custom images must update their\n  equivalent version pins. Rebuild that way any image that supplies its own\n  Copilot CLI newer than 1.0.112. (#651)\n\n\n"}
