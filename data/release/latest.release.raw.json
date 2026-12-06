@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1973745,
       "digest": "sha256:32dc89656b063f00e2c77866ea816c263d28e06ded69a9d2eeca0bd8d797579c",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-04T22:04:21Z",
       "updated_at": "2026-12-04T22:04:22Z",
       "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.50/conductor_cli-0.1.50-py3-none-any.whl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2037,
       "digest": "sha256:f11df77d9c000381845c8dfbc1de59f165e42eecd8e76cf7e01af058e1c869f1",
-      "download_count": 4,
+      "download_count": 12,
       "created_at": "2026-12-04T22:04:21Z",
       "updated_at": "2026-12-04T22:04:22Z",
       "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.50/constraints.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:ff320e99a8c197491ba0ecf4399f53fde645d4d69a47fedea0bfa36b255c9d32",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-12-04T22:04:22Z",
       "updated_at": "2026-12-04T22:04:22Z",
       "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.50/constraints.txt.sha256"
