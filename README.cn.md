@@ -14,14 +14,14 @@ x install conductor
 
 ## 代码洞察
 
-合计: **396,790** 行代码（覆盖前 5 种语言、共 **921** 个文件）。
+合计: **421,088** 行代码（覆盖前 5 种语言、共 **954** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 369,690 | 19,676 | 57,038 | 749 |
-| TypeScript | 9,336 | 1,675 | 1,151 | 31 |
-| Tsx | 6,003 | 396 | 543 | 48 |
-| Yaml | 5,913 | 1,857 | 822 | 85 |
+| Python | 391,739 | 20,011 | 60,045 | 777 |
+| TypeScript | 10,110 | 1,739 | 1,247 | 34 |
+| Tsx | 6,141 | 406 | 551 | 48 |
+| Yaml | 6,037 | 1,908 | 841 | 87 |
 | Json | 4,040 | 0 | 0 | 8 |
 
 ## 源代码
@@ -31,37 +31,37 @@ x install conductor
 
 ## 发布
 
-- **最新版本**: `v0.1.50` (2026-12-04)
-- **最近提交**: 2026-12-04
+- **最新版本**: `v0.1.51` (2026-12-07)
+- **最近提交**: 2026-12-08
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 516 · **Fork**: 84 · **开放 issue**: 213 · **贡献者**: 4,355
+- **Star**: 521 · **Fork**: 86 · **开放 issue**: 220 · **贡献者**: 4,362
 
 ## 累计统计
 
-- **发布数**: 51 · **已合并 PR**: 442 · **开放 PR**: 14 · **已关闭 issue**: 205 · **开放 issue**: 8 · **提交数**: 454
+- **发布数**: 52 · **已合并 PR**: 452 · **开放 PR**: 8 · **已关闭 issue**: 212 · **开放 issue**: 8 · **提交数**: 464
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 6 | 40 | 3 | 14 | 3 | 38 |
-| last60d | 2026-10-07 | 8 | 68 | 3 | 20 | 3 | 65 |
-| 90d | 2026-09-07 | 14 | 132 | 4 | 36 | 5 | 124 |
-| last180d | 2026-06-09 | 32 | 285 | 8 | 131 | 7 | 290 |
-| 360d | 2025-12-11 | 51 | 442 | 14 | 205 | 8 | 453 |
-| last720d | 2024-12-16 | 51 | 442 | 14 | 205 | 8 | 454 |
+| 30d | 2026-11-08 | 7 | 48 | 4 | 21 | 3 | 48 |
+| last60d | 2026-10-09 | 9 | 76 | 4 | 27 | 3 | 75 |
+| 90d | 2026-09-09 | 15 | 135 | 4 | 41 | 5 | 134 |
+| last180d | 2026-06-11 | 33 | 295 | 8 | 138 | 7 | 300 |
+| 360d | 2025-12-13 | 52 | 452 | 8 | 212 | 8 | 463 |
+| last720d | 2024-12-18 | 52 | 452 | 8 | 212 | 8 | 464 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [conductor_cli-0.1.50-py3-none-any.whl](https://github.com/microsoft/conductor/releases/download/v0.1.50/conductor_cli-0.1.50-py3-none-any.whl) | 1.9 MiB | `other` |
-| [conductor_cli-0.1.50.tar.gz](https://github.com/microsoft/conductor/releases/download/v0.1.50/conductor_cli-0.1.50.tar.gz) | 6.3 MiB | `native/unknown` |
-| [constraints.txt](https://github.com/microsoft/conductor/releases/download/v0.1.50/constraints.txt) | 2.0 KiB | `other` |
-| [constraints.txt.sha256](https://github.com/microsoft/conductor/releases/download/v0.1.50/constraints.txt.sha256) | 87 B | `other` |
+| [conductor_cli-0.1.51-py3-none-any.whl](https://github.com/microsoft/conductor/releases/download/v0.1.51/conductor_cli-0.1.51-py3-none-any.whl) | 2.0 MiB | `other` |
+| [conductor_cli-0.1.51.tar.gz](https://github.com/microsoft/conductor/releases/download/v0.1.51/conductor_cli-0.1.51.tar.gz) | 6.5 MiB | `native/unknown` |
+| [constraints.txt](https://github.com/microsoft/conductor/releases/download/v0.1.51/constraints.txt) | 2.1 KiB | `other` |
+| [constraints.txt.sha256](https://github.com/microsoft/conductor/releases/download/v0.1.51/constraints.txt.sha256) | 87 B | `other` |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ conductor 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:13:45Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T10:48:32Z._
