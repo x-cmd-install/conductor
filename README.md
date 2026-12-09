@@ -14,11 +14,11 @@ x install conductor
 
 ## Code insight
 
-Total: **421,088** lines of code across **954** files in the top 5 languages.
+Total: **421,609** lines of code across **955** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 391,739 | 20,011 | 60,045 | 777 |
+| Python | 392,197 | 20,022 | 60,093 | 778 |
 | TypeScript | 10,110 | 1,739 | 1,247 | 34 |
 | Tsx | 6,141 | 406 | 551 | 48 |
 | Yaml | 6,037 | 1,908 | 841 | 87 |
@@ -31,37 +31,37 @@ Total: **421,088** lines of code across **954** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.1.51` (2026-12-07)
+- **Latest**: `v0.1.52` (2026-12-08)
 - **Last commit**: 2026-12-08
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 521 · **Forks**: 86 · **Open issues**: 220 · **Contributors**: 4,362
+- **Stars**: 522 · **Forks**: 86 · **Open issues**: 221 · **Contributors**: 4,366
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 452 · **Open PRs**: 8 · **Closed issues**: 212 · **Open issues**: 8 · **Commits**: 464
+- **Releases**: 53 · **Merged PRs**: 455 · **Open PRs**: 6 · **Closed issues**: 213 · **Open issues**: 8 · **Commits**: 467
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 7 | 48 | 4 | 21 | 3 | 48 |
-| last60d | 2026-10-09 | 9 | 76 | 4 | 27 | 3 | 75 |
-| 90d | 2026-09-09 | 15 | 135 | 4 | 41 | 5 | 134 |
-| last180d | 2026-06-11 | 33 | 295 | 8 | 138 | 7 | 300 |
-| 360d | 2025-12-13 | 52 | 452 | 8 | 212 | 8 | 463 |
-| last720d | 2024-12-18 | 52 | 452 | 8 | 212 | 8 | 464 |
+| 30d | 2026-11-09 | 8 | 51 | 2 | 22 | 3 | 51 |
+| last60d | 2026-10-10 | 10 | 79 | 2 | 28 | 3 | 78 |
+| 90d | 2026-09-10 | 15 | 136 | 2 | 42 | 5 | 137 |
+| last180d | 2026-06-12 | 34 | 298 | 6 | 139 | 7 | 303 |
+| 360d | 2025-12-14 | 53 | 455 | 6 | 213 | 8 | 466 |
+| last720d | 2024-12-19 | 53 | 455 | 6 | 213 | 8 | 467 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [conductor_cli-0.1.51-py3-none-any.whl](https://github.com/microsoft/conductor/releases/download/v0.1.51/conductor_cli-0.1.51-py3-none-any.whl) | 2.0 MiB | `other` |
-| [conductor_cli-0.1.51.tar.gz](https://github.com/microsoft/conductor/releases/download/v0.1.51/conductor_cli-0.1.51.tar.gz) | 6.5 MiB | `native/unknown` |
-| [constraints.txt](https://github.com/microsoft/conductor/releases/download/v0.1.51/constraints.txt) | 2.1 KiB | `other` |
-| [constraints.txt.sha256](https://github.com/microsoft/conductor/releases/download/v0.1.51/constraints.txt.sha256) | 87 B | `other` |
+| [conductor_cli-0.1.52-py3-none-any.whl](https://github.com/microsoft/conductor/releases/download/v0.1.52/conductor_cli-0.1.52-py3-none-any.whl) | 2.0 MiB | `other` |
+| [conductor_cli-0.1.52.tar.gz](https://github.com/microsoft/conductor/releases/download/v0.1.52/conductor_cli-0.1.52.tar.gz) | 6.6 MiB | `native/unknown` |
+| [constraints.txt](https://github.com/microsoft/conductor/releases/download/v0.1.52/constraints.txt) | 2.1 KiB | `other` |
+| [constraints.txt.sha256](https://github.com/microsoft/conductor/releases/download/v0.1.52/constraints.txt.sha256) | 87 B | `other` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for conductor lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:48:31Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:03:33Z._
