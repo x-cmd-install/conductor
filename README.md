@@ -37,22 +37,22 @@ Total: **433,719** lines of code across **968** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 527 · **Forks**: 86 · **Open issues**: 227 · **Contributors**: 4,368
+- **Stars**: 527 · **Forks**: 86 · **Open issues**: 233 · **Contributors**: 4,371
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 467 · **Open PRs**: 10 · **Closed issues**: 219 · **Open issues**: 8 · **Commits**: 479
+- **Releases**: 55 · **Merged PRs**: 467 · **Open PRs**: 10 · **Closed issues**: 223 · **Open issues**: 10 · **Commits**: 479
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 9 | 58 | 6 | 27 | 3 | 52 |
-| last60d | 2026-10-16 | 12 | 87 | 6 | 34 | 3 | 89 |
-| 90d | 2026-09-16 | 17 | 141 | 6 | 46 | 4 | 140 |
-| last180d | 2026-06-18 | 35 | 298 | 10 | 142 | 7 | 303 |
-| 360d | 2025-12-20 | 55 | 467 | 10 | 219 | 8 | 478 |
-| last720d | 2024-12-25 | 55 | 467 | 10 | 219 | 8 | 479 |
+| 30d | 2026-11-16 | 9 | 56 | 6 | 31 | 5 | 52 |
+| last60d | 2026-10-17 | 12 | 87 | 6 | 38 | 5 | 89 |
+| 90d | 2026-09-17 | 17 | 139 | 6 | 50 | 6 | 140 |
+| last180d | 2026-06-19 | 35 | 297 | 10 | 146 | 9 | 303 |
+| 360d | 2025-12-21 | 55 | 467 | 10 | 223 | 10 | 478 |
+| last720d | 2024-12-26 | 55 | 467 | 10 | 223 | 10 | 479 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for conductor lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:24:47Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:31:15Z._
