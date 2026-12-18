@@ -14,11 +14,11 @@ x install conductor
 
 ## Code insight
 
-Total: **436,889** lines of code across **969** files in the top 5 languages.
+Total: **437,188** lines of code across **969** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 407,335 | 20,204 | 61,889 | 792 |
+| Python | 407,634 | 20,229 | 61,925 | 792 |
 | TypeScript | 10,110 | 1,739 | 1,247 | 34 |
 | Tsx | 6,141 | 406 | 551 | 48 |
 | Yaml | 6,037 | 1,908 | 841 | 87 |
@@ -37,22 +37,22 @@ Total: **436,889** lines of code across **969** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 528 · **Forks**: 86 · **Open issues**: 234 · **Contributors**: 4,371
+- **Stars**: 529 · **Forks**: 86 · **Open issues**: 234 · **Contributors**: 4,371
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 475 · **Open PRs**: 9 · **Closed issues**: 227 · **Open issues**: 7 · **Commits**: 487
+- **Releases**: 56 · **Merged PRs**: 476 · **Open PRs**: 8 · **Closed issues**: 228 · **Open issues**: 6 · **Commits**: 488
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 10 | 64 | 5 | 34 | 3 | 60 |
-| last60d | 2026-10-18 | 13 | 95 | 5 | 40 | 3 | 97 |
-| 90d | 2026-09-18 | 18 | 145 | 5 | 54 | 3 | 148 |
-| last180d | 2026-06-20 | 36 | 304 | 9 | 150 | 6 | 311 |
-| 360d | 2025-12-22 | 56 | 475 | 9 | 227 | 7 | 486 |
-| last720d | 2024-12-27 | 56 | 475 | 9 | 227 | 7 | 487 |
+| 30d | 2026-11-18 | 10 | 62 | 4 | 34 | 2 | 61 |
+| last60d | 2026-10-19 | 13 | 94 | 4 | 41 | 2 | 98 |
+| 90d | 2026-09-19 | 18 | 145 | 4 | 55 | 2 | 149 |
+| last180d | 2026-06-21 | 36 | 305 | 8 | 151 | 5 | 312 |
+| 360d | 2025-12-23 | 56 | 476 | 8 | 228 | 6 | 487 |
+| last720d | 2024-12-28 | 56 | 476 | 8 | 228 | 6 | 488 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for conductor lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:56:15Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:01:11Z._
