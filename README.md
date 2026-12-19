@@ -31,37 +31,37 @@ Total: **437,188** lines of code across **969** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.1.56` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Latest**: `v0.1.57` (2026-12-18)
+- **Last commit**: 2026-12-18
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 529 · **Forks**: 86 · **Open issues**: 234 · **Contributors**: 4,371
+- **Stars**: 530 · **Forks**: 87 · **Open issues**: 234 · **Contributors**: 4,371
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 476 · **Open PRs**: 8 · **Closed issues**: 228 · **Open issues**: 6 · **Commits**: 488
+- **Releases**: 57 · **Merged PRs**: 477 · **Open PRs**: 9 · **Closed issues**: 228 · **Open issues**: 6 · **Commits**: 489
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 10 | 62 | 4 | 34 | 2 | 61 |
-| last60d | 2026-10-19 | 13 | 94 | 4 | 41 | 2 | 98 |
-| 90d | 2026-09-19 | 18 | 145 | 4 | 55 | 2 | 149 |
-| last180d | 2026-06-21 | 36 | 305 | 8 | 151 | 5 | 312 |
-| 360d | 2025-12-23 | 56 | 476 | 8 | 228 | 6 | 487 |
-| last720d | 2024-12-28 | 56 | 476 | 8 | 228 | 6 | 488 |
+| 30d | 2026-11-19 | 11 | 60 | 5 | 34 | 2 | 62 |
+| last60d | 2026-10-20 | 14 | 94 | 5 | 41 | 2 | 99 |
+| 90d | 2026-09-20 | 19 | 144 | 5 | 54 | 2 | 150 |
+| last180d | 2026-06-22 | 37 | 306 | 9 | 151 | 5 | 313 |
+| 360d | 2025-12-24 | 57 | 477 | 9 | 228 | 6 | 488 |
+| last720d | 2024-12-29 | 57 | 477 | 9 | 228 | 6 | 489 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [conductor_cli-0.1.56-py3-none-any.whl](https://github.com/microsoft/conductor/releases/download/v0.1.56/conductor_cli-0.1.56-py3-none-any.whl) | 2.0 MiB | `other` |
-| [conductor_cli-0.1.56.tar.gz](https://github.com/microsoft/conductor/releases/download/v0.1.56/conductor_cli-0.1.56.tar.gz) | 6.8 MiB | `native/unknown` |
-| [constraints.txt](https://github.com/microsoft/conductor/releases/download/v0.1.56/constraints.txt) | 2.3 KiB | `other` |
-| [constraints.txt.sha256](https://github.com/microsoft/conductor/releases/download/v0.1.56/constraints.txt.sha256) | 87 B | `other` |
+| [conductor_cli-0.1.57-py3-none-any.whl](https://github.com/microsoft/conductor/releases/download/v0.1.57/conductor_cli-0.1.57-py3-none-any.whl) | 2.0 MiB | `other` |
+| [conductor_cli-0.1.57.tar.gz](https://github.com/microsoft/conductor/releases/download/v0.1.57/conductor_cli-0.1.57.tar.gz) | 6.8 MiB | `native/unknown` |
+| [constraints.txt](https://github.com/microsoft/conductor/releases/download/v0.1.57/constraints.txt) | 2.3 KiB | `other` |
+| [constraints.txt.sha256](https://github.com/microsoft/conductor/releases/download/v0.1.57/constraints.txt.sha256) | 87 B | `other` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for conductor lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:01:11Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:55:20Z._
