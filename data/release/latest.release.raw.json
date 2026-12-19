@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/microsoft/conductor/releases/485700935",
-  "assets_url": "https://api.github.com/repos/microsoft/conductor/releases/485700935/assets",
-  "upload_url": "https://uploads.github.com/repos/microsoft/conductor/releases/485700935/assets{?name,label}",
-  "html_url": "https://github.com/microsoft/conductor/releases/tag/v0.1.56",
-  "id": 485700935,
+  "url": "https://api.github.com/repos/microsoft/conductor/releases/487809371",
+  "assets_url": "https://api.github.com/repos/microsoft/conductor/releases/487809371/assets",
+  "upload_url": "https://uploads.github.com/repos/microsoft/conductor/releases/487809371/assets{?name,label}",
+  "html_url": "https://github.com/microsoft/conductor/releases/tag/v0.1.57",
+  "id": 487809371,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDORG39AM4c8zVH",
-  "tag_name": "v0.1.56",
+  "node_id": "RE_kwDORG39AM4dE2Fb",
+  "tag_name": "v0.1.57",
   "target_commitish": "main",
-  "name": "Conductor 0.1.56",
+  "name": "Conductor 0.1.57",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-17T01:12:26Z",
-  "updated_at": "2026-12-17T01:35:36Z",
-  "published_at": "2026-12-17T01:35:36Z",
+  "created_at": "2026-12-18T11:22:37Z",
+  "updated_at": "2026-12-18T11:42:51Z",
+  "published_at": "2026-12-18T11:42:51Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/microsoft/conductor/releases/assets/893399342",
-      "id": 893399342,
-      "node_id": "RA_kwDORG39AM41QDEu",
-      "name": "conductor_cli-0.1.56-py3-none-any.whl",
+      "url": "https://api.github.com/repos/microsoft/conductor/releases/assets/900833944",
+      "id": 900833944,
+      "node_id": "RA_kwDORG39AM41saKY",
+      "name": "conductor_cli-0.1.57-py3-none-any.whl",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,18 +65,18 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 2104655,
-      "digest": "sha256:47795e998c98c5f0371655831ba43e801536fccc3c029e0b82bb8559ef073554",
-      "download_count": 2,
-      "created_at": "2026-12-17T01:35:34Z",
-      "updated_at": "2026-12-17T01:35:35Z",
-      "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.56/conductor_cli-0.1.56-py3-none-any.whl"
+      "size": 2105836,
+      "digest": "sha256:50015479f57256ea56c62f531d341efe36997bef25a58711c86473fbc1d57f6b",
+      "download_count": 1,
+      "created_at": "2026-12-18T11:42:50Z",
+      "updated_at": "2026-12-18T11:42:50Z",
+      "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.57/conductor_cli-0.1.57-py3-none-any.whl"
     },
     {
-      "url": "https://api.github.com/repos/microsoft/conductor/releases/assets/893399349",
-      "id": 893399349,
-      "node_id": "RA_kwDORG39AM41QDE1",
-      "name": "conductor_cli-0.1.56.tar.gz",
+      "url": "https://api.github.com/repos/microsoft/conductor/releases/assets/900833954",
+      "id": 900833954,
+      "node_id": "RA_kwDORG39AM41saKi",
+      "name": "conductor_cli-0.1.57.tar.gz",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -101,17 +101,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 7077939,
-      "digest": "sha256:2f94e21e7c4dff8f1776469c307d82418b81e53d44a149c66abfc092138d7de5",
+      "size": 7082298,
+      "digest": "sha256:dc4d5d1cf6ad448c4923defbdd8637abd351a6fea4aa8d4ac2c0c1376a535143",
       "download_count": 1,
-      "created_at": "2026-12-17T01:35:35Z",
-      "updated_at": "2026-12-17T01:35:35Z",
-      "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.56/conductor_cli-0.1.56.tar.gz"
+      "created_at": "2026-12-18T11:42:50Z",
+      "updated_at": "2026-12-18T11:42:51Z",
+      "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.57/conductor_cli-0.1.57.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/microsoft/conductor/releases/assets/893399338",
-      "id": 893399338,
-      "node_id": "RA_kwDORG39AM41QDEq",
+      "url": "https://api.github.com/repos/microsoft/conductor/releases/assets/900833940",
+      "id": 900833940,
+      "node_id": "RA_kwDORG39AM41saKU",
       "name": "constraints.txt",
       "label": "",
       "uploader": {
@@ -139,15 +139,15 @@
       "state": "uploaded",
       "size": 2406,
       "digest": "sha256:a208cfaa0bb6b92b4fca3c4979fa69be6ece6c5e616e8bcd5b0a655b578edcfa",
-      "download_count": 25,
-      "created_at": "2026-12-17T01:35:34Z",
-      "updated_at": "2026-12-17T01:35:35Z",
-      "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.56/constraints.txt"
+      "download_count": 11,
+      "created_at": "2026-12-18T11:42:49Z",
+      "updated_at": "2026-12-18T11:42:50Z",
+      "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.57/constraints.txt"
     },
     {
-      "url": "https://api.github.com/repos/microsoft/conductor/releases/assets/893399347",
-      "id": 893399347,
-      "node_id": "RA_kwDORG39AM41QDEz",
+      "url": "https://api.github.com/repos/microsoft/conductor/releases/assets/900833950",
+      "id": 900833950,
+      "node_id": "RA_kwDORG39AM41saKe",
       "name": "constraints.txt.sha256",
       "label": "",
       "uploader": {
@@ -175,13 +175,13 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:9f1ec3015ace64fb6c1afc8317244e8ebdf7d1d68d47d1cd7bf65a56b027dd3b",
-      "download_count": 25,
-      "created_at": "2026-12-17T01:35:34Z",
-      "updated_at": "2026-12-17T01:35:35Z",
-      "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.56/constraints.txt.sha256"
+      "download_count": 11,
+      "created_at": "2026-12-18T11:42:50Z",
+      "updated_at": "2026-12-18T11:42:50Z",
+      "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.57/constraints.txt.sha256"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/microsoft/conductor/tarball/v0.1.56",
-  "zipball_url": "https://api.github.com/repos/microsoft/conductor/zipball/v0.1.56",
-  "body": "## [0.1.56] - 2026-12-16\n\n### Fixed\n\n- **Duplicate step names are rejected**: a workflow that defines two agents,\n  two parallel groups, or two for-each groups with the same `name` now fails to\n  load with an error naming the duplicate. (#734)\n- **Windows service file reads**: `conductor service` now briefly retries\n  reads of control-channel files, saved state and heartbeats when Windows\n  reports a transient sharing violation, instead of failing immediately. (#750)\n\n\n"
+  "tarball_url": "https://api.github.com/repos/microsoft/conductor/tarball/v0.1.57",
+  "zipball_url": "https://api.github.com/repos/microsoft/conductor/zipball/v0.1.57",
+  "body": "## [0.1.57] - 2026-12-18\n\n### Fixed\n\n- The `claude` and `openai` providers now keep compacted history across tool\n  calls. Compaction accounts for content already removed, avoiding unnecessary\n  summary requests and preserving summaries that fit the target. (#744)\n\n\n"
 }
