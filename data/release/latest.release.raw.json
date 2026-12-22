@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2406,
       "digest": "sha256:a208cfaa0bb6b92b4fca3c4979fa69be6ece6c5e616e8bcd5b0a655b578edcfa",
-      "download_count": 28,
+      "download_count": 45,
       "created_at": "2026-12-18T11:42:49Z",
       "updated_at": "2026-12-18T11:42:50Z",
       "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.57/constraints.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:9f1ec3015ace64fb6c1afc8317244e8ebdf7d1d68d47d1cd7bf65a56b027dd3b",
-      "download_count": 25,
+      "download_count": 42,
       "created_at": "2026-12-18T11:42:50Z",
       "updated_at": "2026-12-18T11:42:50Z",
       "browser_download_url": "https://github.com/microsoft/conductor/releases/download/v0.1.57/constraints.txt.sha256"
