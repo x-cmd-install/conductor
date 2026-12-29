@@ -14,14 +14,14 @@ x install conductor
 
 ## Code insight
 
-Total: **437,188** lines of code across **969** files in the top 5 languages.
+Total: **438,466** lines of code across **977** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 407,634 | 20,229 | 61,925 | 792 |
+| Python | 408,903 | 20,208 | 62,082 | 800 |
 | TypeScript | 10,110 | 1,739 | 1,247 | 34 |
 | Tsx | 6,141 | 406 | 551 | 48 |
-| Yaml | 6,037 | 1,908 | 841 | 87 |
+| Yaml | 6,045 | 1,909 | 841 | 87 |
 | Json | 4,040 | 0 | 0 | 8 |
 
 ## Source
@@ -32,27 +32,27 @@ Total: **437,188** lines of code across **969** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.1.57` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-29
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 535 · **Forks**: 90 · **Open issues**: 236 · **Contributors**: 4,348
+- **Stars**: 536 · **Forks**: 90 · **Open issues**: 236 · **Contributors**: 4,358
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 476 · **Open PRs**: 18 · **Closed issues**: 228 · **Open issues**: 8 · **Commits**: 489
+- **Releases**: 57 · **Merged PRs**: 485 · **Open PRs**: 9 · **Closed issues**: 231 · **Open issues**: 5 · **Commits**: 498
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 9 | 55 | 13 | 31 | 4 | 43 |
-| last60d | 2026-10-29 | 14 | 84 | 14 | 37 | 4 | 81 |
-| 90d | 2026-09-29 | 16 | 119 | 14 | 46 | 4 | 113 |
-| last180d | 2026-07-01 | 36 | 300 | 18 | 147 | 7 | 298 |
-| 360d | 2026-01-02 | 57 | 476 | 18 | 228 | 8 | 488 |
-| last720d | 2025-01-07 | 57 | 476 | 18 | 228 | 8 | 489 |
+| 30d | 2026-11-29 | 9 | 64 | 4 | 34 | 1 | 52 |
+| last60d | 2026-10-30 | 13 | 93 | 5 | 39 | 1 | 90 |
+| 90d | 2026-09-30 | 16 | 124 | 5 | 48 | 1 | 122 |
+| last180d | 2026-07-02 | 36 | 305 | 9 | 148 | 4 | 307 |
+| 360d | 2026-01-03 | 57 | 485 | 9 | 231 | 5 | 497 |
+| last720d | 2025-01-08 | 57 | 485 | 9 | 231 | 5 | 498 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for conductor lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:57:53Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:55:25Z._
