@@ -2,145 +2,151 @@ about:
   description: "A CLI tool for defining and running multi-agent workflows with the GitHub Copilot SDK and Anthropic Agents SDK."
   license: MIT
   homepage: 
-  head: 084e95d
+  head: 4508508
   archived: false
-  latestVersion: "v0.1.59"
-  latestRelease: "v0.1.59"
+  latestVersion: "v0.1.63"
+  latestRelease: "v0.1.63"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:30:52Z
+  collectedAt: 2027-01-02T05:52:11Z
 timeline:
   created: 2026-02-02
-  lastCommit: 2026-12-31
-  lastVersion: 2026-12-30
-  lastRelease: 2026-12-30
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
   lastPrerelease: 
 popularity:
-  star: 538
+  star: 541
   watcher: 4
-  fork: 93
-  release: 59
-  contributor: 4338
-  pullRequest: 541
-  issue: 240
+  fork: 94
+  release: 61
+  contributor: 4300
+  pullRequest: 550
+  issue: 241
 language:
-  Python: 20115997
-  TypeScript: 771248
+  Python: 20511581
+  TypeScript: 838374
   PowerShell: 84270
-  Shell: 78002
+  Shell: 81406
+  Swift: 29566
   Dockerfile: 8122
   CSS: 5010
   Makefile: 2971
   HTML: 840
-totalBytes: 21066460
+totalBytes: 21562140
 recent:
   last30d:
-    since: 2026-12-02
-    release: 11
-    mergedPR: 74
-    openPR: 4
-    closedIssue: 37
+    since: 2026-12-03
+    release: 13
+    mergedPR: 69
+    openPR: 6
+    closedIssue: 30
     openIssue: 1
-    commit: 65
+    commit: 72
   last60d:
-    since: 2026-11-02
-    release: 14
-    mergedPR: 100
-    openPR: 6
-    closedIssue: 42
+    since: 2026-11-03
+    release: 16
+    mergedPR: 106
+    openPR: 8
+    closedIssue: 43
     openIssue: 2
-    commit: 103
+    commit: 110
   last90d:
-    since: 2026-10-03
-    release: 17
-    mergedPR: 133
-    openPR: 6
-    closedIssue: 51
+    since: 2026-10-04
+    release: 19
+    mergedPR: 139
+    openPR: 8
+    closedIssue: 52
     openIssue: 2
-    commit: 135
+    commit: 142
   last180d:
-    since: 2026-07-05
-    release: 38
-    mergedPR: 318
-    openPR: 10
-    closedIssue: 151
+    since: 2026-07-06
+    release: 40
+    mergedPR: 325
+    openPR: 9
+    closedIssue: 152
     openIssue: 5
-    commit: 320
+    commit: 327
   last360d:
-    since: 2026-01-06
-    release: 59
-    mergedPR: 498
-    openPR: 10
-    closedIssue: 234
+    since: 2026-01-07
+    release: 61
+    mergedPR: 505
+    openPR: 12
+    closedIssue: 235
     openIssue: 6
-    commit: 510
+    commit: 517
   last720d:
-    since: 2025-01-11
-    release: 59
-    mergedPR: 498
-    openPR: 10
-    closedIssue: 234
+    since: 2025-01-12
+    release: 61
+    mergedPR: 505
+    openPR: 12
+    closedIssue: 235
     openIssue: 6
-    commit: 511
+    commit: 518
 total:
-  release: 59
-  mergedPR: 498
-  openPR: 10
-  closedIssue: 234
+  release: 61
+  mergedPR: 505
+  openPR: 12
+  closedIssue: 235
   openIssue: 6
-  commit: 511
+  commit: 518
 ---
 path: /home/runner/.x-repo/github.com/microsoft/conductor
-collectedAt: 2027-01-01T06:31:03Z
+collectedAt: 2027-01-02T05:52:18Z
 loc:
   Python:
-    code: 411244
-    comments: 20228
-    blanks: 62319
-    files: 800
+    code: 420104
+    comments: 20283
+    blanks: 63369
+    files: 835
   TypeScript:
-    code: 10110
-    comments: 1739
-    blanks: 1247
-    files: 34
+    code: 11407
+    comments: 1738
+    blanks: 1363
+    files: 43
   Tsx:
-    code: 6141
+    code: 6423
     comments: 406
-    blanks: 551
-    files: 48
+    blanks: 562
+    files: 49
   Yaml:
-    code: 6045
-    comments: 1909
-    blanks: 841
-    files: 87
+    code: 6154
+    comments: 1912
+    blanks: 849
+    files: 90
   Json:
-    code: 4077
+    code: 4693
     comments: 0
     blanks: 0
-    files: 8
+    files: 9
   PowerShell:
     code: 1443
     comments: 283
     blanks: 79
     files: 1
   Sh:
-    code: 1176
-    comments: 449
-    blanks: 135
-    files: 2
+    code: 1240
+    comments: 458
+    blanks: 140
+    files: 4
+  Swift:
+    code: 634
+    comments: 10
+    blanks: 48
+    files: 5
   Css:
     code: 222
     comments: 14
     blanks: 36
     files: 2
   Toml:
-    code: 152
+    code: 154
     comments: 56
-    blanks: 15
+    blanks: 16
     files: 1
   JavaScript:
-    code: 96
+    code: 112
     comments: 0
-    blanks: 0
+    blanks: 2
     files: 1
   Makefile:
     code: 52
@@ -164,20 +170,20 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 35225
-    blanks: 9413
-    files: 94
+    comments: 35850
+    blanks: 9542
+    files: 97
   Text:
     code: 0
     comments: 1
     blanks: 0
     files: 1
 total:
-  code: 448245
-  comments: 61383
-  blanks: 75541
-  files: 1086
+  code: 460175
+  comments: 62087
+  blanks: 76915
+  files: 1145
 ---
 
 ---
-{"id":503852104,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORG39AM4eCCxI","tag_name":"v0.1.59","target_commitish":"main","name":"Conductor 0.1.59","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-30T11:25:50Z","updated_at":"2026-12-30T11:48:29Z","published_at":"2026-12-30T11:48:29Z","assets":[{"id":971371569,"node_id":"RA_kwDORG39AM455fQx","name":"conductor_cli-0.1.59-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2107032,"digest":"sha256:48bcdf73184736dbebf8cc14e57bfbfd6e61b79a96d3ff3ce1e7e5c9f762ed71","download_count":30,"created_at":"2026-12-30T11:48:28Z","updated_at":"2026-12-30T11:48:29Z"},{"id":971371566,"node_id":"RA_kwDORG39AM455fQu","name":"conductor_cli-0.1.59.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":7120472,"digest":"sha256:d19d3c28321b1b12f4263c63f8d54845640277236e36153a6b875f6c37038506","download_count":3,"created_at":"2026-12-30T11:48:28Z","updated_at":"2026-12-30T11:48:29Z"},{"id":971371565,"node_id":"RA_kwDORG39AM455fQt","name":"constraints.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":2464,"digest":"sha256:73379bb7020d4415661a17d0bd89e37ca11232c309a6436747e001391fdec245","download_count":64,"created_at":"2026-12-30T11:48:28Z","updated_at":"2026-12-30T11:48:28Z"},{"id":971371577,"node_id":"RA_kwDORG39AM455fQ5","name":"constraints.txt.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":87,"digest":"sha256:7f969e850ba1171acae75c51fdc0276e72a273fd3f22068d85c70761d192f4d4","download_count":50,"created_at":"2026-12-30T11:48:28Z","updated_at":"2026-12-30T11:48:28Z"}],"body":"## [0.1.59] - 2026-12-30\n\n### Added\n\n- `for_each` groups can use [`failure_mode: collect_errors`](docs/dynamic-parallel.md#collect_errors)\n  to route with `outputs`, `errors`, and `count` even when every item fails\n  recoverably. Empty input still produces no errors. Configuration and template\n  errors, cancellations, gate refusals, and workflow limits still stop the run.\n  Use unique `key_by` values or omit `key_by` to use item indices. Existing\n  failure modes, defaults, and static parallel groups are unchanged. (#769)\n\n### Fixed\n\n- Once workflow teardown starts, Docker runner and staging shutdown no longer\n  waits for MCP closure or an earlier backend to finish. Each MCP connection\n  still closes its SDK before its target. Conductor warns and leaves the\n  workspace volume in place if required releases or volume ownership cannot\n  be confirmed, including release of a managed local workspace in mixed runs.\n  This does not change how long a step takes to reach teardown. (#768)\n- Docker cleanup is now scoped to the workspace lease for each attempt, so a\n  late inventory response from an older attempt cannot remove a resumed run’s\n  containers. A retained workspace can be reattached on the same backend. An\n  unconfirmed Docker write can hold the local claim and block another attempt\n  while the owner is alive. This protection applies on one host with a shared\n  `CONDUCTOR_HOME`; it cannot recall commands already sent to Docker. After a\n  lost connection, controller death, or a claim warning, verify ownership,\n  labels, workspace incarnation, and mounts before retrying. See the\n  [Docker recovery guidance](docs/design/docker-backend.md#orphaned-resource-cleanup).\n  No checkpoint, Docker label, or CLI format migration is required. (#768)\n- When you interrupt a Claude or OpenAI agent between model calls and keep its\n  partial result, completed calls now count toward total tokens, cost, and\n  audit-mode budget warnings. The context-window display still uses the most\n  recent call’s input size. This does not recover usage for an in-flight call\n  or change accounting when you give guidance or resume from the dashboard. (#770)\n\n\n"}
+{"id":507227347,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORG39AM4eO6zT","tag_name":"v0.1.63","target_commitish":"main","name":"Conductor 0.1.63","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-02T03:54:34Z","updated_at":"2027-01-02T04:15:44Z","published_at":"2027-01-02T04:15:44Z","assets":[{"id":987570526,"node_id":"RA_kwDORG39AM463SFe","name":"conductor_cli-0.1.63-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2159979,"digest":"sha256:4670bea406c742c4887ef8ece266d5ce2a655f8ff67feee340a19aa3f94b92b2","download_count":9,"created_at":"2027-01-02T04:15:31Z","updated_at":"2027-01-02T04:15:32Z"},{"id":987570525,"node_id":"RA_kwDORG39AM463SFd","name":"conductor_cli-0.1.63.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":7271188,"digest":"sha256:d8633ad2a281ff4403fce09521f94dc0d9bd649a4fd9c3d6f437a4e3fa348a90","download_count":2,"created_at":"2027-01-02T04:15:31Z","updated_at":"2027-01-02T04:15:43Z"},{"id":987570524,"node_id":"RA_kwDORG39AM463SFc","name":"constraints.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":2464,"digest":"sha256:73379bb7020d4415661a17d0bd89e37ca11232c309a6436747e001391fdec245","download_count":3,"created_at":"2027-01-02T04:15:31Z","updated_at":"2027-01-02T04:15:32Z"},{"id":987570530,"node_id":"RA_kwDORG39AM463SFi","name":"constraints.txt.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":87,"digest":"sha256:7f969e850ba1171acae75c51fdc0276e72a273fd3f22068d85c70761d192f4d4","download_count":2,"created_at":"2027-01-02T04:15:31Z","updated_at":"2027-01-02T04:15:32Z"}],"body":"## [0.1.63] - 2027-01-01\n\n### Fixed\n\n- **Release installer on Apple Silicon**: installing or updating Conductor on\n  macOS 27+ no longer requires a separate Apple helper download. The installer\n  uses the release wheel and leaves helper setup optional, so other providers\n  can be used without installing Apple’s Command Line Tools. (#793)\n\n### Changed\n\n- The experimental [Apple provider](docs/providers/apple.md) now ships Swift\n  source instead of a prebuilt helper. Run `conductor provider apple setup` after\n  installing or updating Conductor on Apple Silicon with macOS 27+ and the\n  macOS 27+ SDK. Command Line Tools are sufficient. (#783)\n\n\n"}
